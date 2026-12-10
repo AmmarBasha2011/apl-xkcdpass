@@ -3,7 +3,7 @@
  "package": "xkcdpass",
  "version": "1.0.0",
  "title": "مكتبة xkcdpass للغة APL",
- "description": "مكتبة xkcdpass للغة APL. كلمات عربية للغة APL تلف حزمة xkcdpass.",
+ "description": "توليد عبارات مرور من كلمات متعددة بأسماء عربية: القوائم والحالة.",
  "entry": "xkcdpass_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
